@@ -17,6 +17,13 @@ Theodia is an offline-first mobile application for reading and researching bibli
 - **Hymns** — More than 2,000 hymn texts accessible offline.
 - **Expandable library** — Install extra Bibles, commentaries, and volumes on demand. The current catalog lists 66 Bibles, 69 commentaries, and 295 books.
 
+## Tablet support
+
+- Optimized for tablet usage.
+- Split pane layout for many screens.
+- External keyboard support for commonly used features.
+- Supports iPad and Android tablets.
+  
 ## Theophilus AI
 
 An optional study helper that connects to an OpenAI-compatible endpoint of your choice. It can examine passages, retrieve definitions, identify linked verses, and answer questions.
