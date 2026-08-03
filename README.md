@@ -11,7 +11,7 @@ Theodia is an offline-first mobile application for reading and researching bibli
 ## Features
 
 - **Offline-first content** — Every Bible, lexicon, commentary, and cross-reference is bundled on-device. Search, bookmark, and take notes on a plane, in the woods, or anywhere signal doesn't reach.
-- **Parallel translations** — Twelve translations, side by side, including versions like the KJV and LEB, plus Greek transliterations and original Hebrew.
+- **Parallel translations** — Twelve translations, side by side, including versions like the KJV, WEB, ULT, and BSB, plus transliterations and original Greek and Hebrew.
 - **Study tools** — Strong's numbers, verse-level cross-references, interlinear Hebrew and Greek. Tap a word to inspect morphology, glosses, and lexicon material.
 - **Personal data** — Bookmarks, highlights, and observations remain on your device, with an export function available.
 - **Hymns** — More than 2,000 hymn texts accessible offline.
