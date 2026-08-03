@@ -29,6 +29,15 @@ An optional study helper that connects to an OpenAI-compatible endpoint of your 
 - No data collection
 - Network activity is limited to endpoints configured by you
 
+## Pricing
+
+- Low one-time purchase price
+- Free upgrades for life
+- No recurring subscription fee
+- No advertising
+- No in-app purchases
+- No requests for donations
+  
 ## Availability
 
 Theodia is available for iOS and Android.
