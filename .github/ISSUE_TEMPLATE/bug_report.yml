@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the app is not working right
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please fill in what you can.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you did to trigger it.
+      placeholder: I opened ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: What you thought should happen instead.
+    validations:
+      required: false
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: Found in the app's About screen.
+      placeholder: "e.g. 0.5.0 (build 70)"
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS
+      placeholder: "e.g. iPhone 15, iOS 26.5"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Paste any error output or screenshots.
+      render: text
