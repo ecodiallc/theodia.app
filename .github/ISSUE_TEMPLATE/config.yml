@@ -3,6 +3,6 @@ contact_links:
   - name: Questions and discussions
     url: https://github.com/ecodiallc/theodia.app/discussions
     about: Ask a question or share a tip with other users
-  - name: Theodia help
-    url: https://theodia.app/help
-    about: Guides, FAQs and tutorials for the Theodia app
+  - name: Theodia FAQ
+    url: https://theodia.app/FAQ.html
+    about: Frequently asked questions about the Theodia app
